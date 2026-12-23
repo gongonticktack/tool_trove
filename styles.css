@@ -65,6 +65,29 @@ body {
   font-size: 0.95rem;
 }
 
+/* 言語切替（ヘッダー右上） */
+.header-titles { flex: 1 1 auto; min-width: 0; }
+.lang-button {
+  flex: none;
+  padding: 8px 12px;
+  border: 1px solid color-mix(in srgb, var(--on-main) 45%, var(--main));
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--on-main) 14%, var(--main));
+  color: var(--on-main);
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.lang-button:hover {
+  background: color-mix(in srgb, var(--on-main) 24%, var(--main));
+}
+.lang-button:focus-visible {
+  outline: 2px solid var(--on-main);
+  outline-offset: 2px;
+}
+
 /* パレット切替（独自ドロップダウン） */
 .palette-dropdown {
   position: relative;
@@ -602,7 +625,8 @@ footer {
   .cards { grid-template-columns: 1fr; }
   .header-inner h1 { font-size: 1.5rem; }
   /* パレット切替はタイトルの下に全幅で置き、メニューが画面外にはみ出さないようにする */
-  .palette-dropdown { width: 100%; }
+  .palette-dropdown { width: 100%; order: 3; }
+  .lang-button { order: 2; padding: 7px 10px; font-size: 0.9rem; }
   .palette-button { width: 100%; }
   .palette-menu { min-width: 0; width: 100%; }
 }

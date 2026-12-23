@@ -14,8 +14,8 @@
   </div>
   <div class="header-inner">
     <div class="header-titles">
-      <h1>技術スタック</h1>
-      <p class="header-sub">面白そうなOSSレジストリ</p>
+      <h1 id="site-title">技術スタック</h1>
+      <p class="header-sub" id="header-sub">面白そうなOSSレジストリ</p>
     </div>
     <div class="palette-dropdown" id="palette-dropdown">
       <button type="button" class="palette-button" id="palette-button" aria-haspopup="listbox" aria-expanded="false" aria-label="カラーパレット">
@@ -25,13 +25,14 @@
       </button>
       <ul class="palette-menu" id="palette-menu" role="listbox" aria-label="カラーパレット" hidden></ul>
     </div>
+    <button type="button" class="lang-button" id="lang-button" aria-label="Switch language">🌐 English</button>
   </div>
 </header>
 
 <main>
   <section class="summary" id="summary" aria-label="集計">
-    <div class="summary-item"><span class="summary-num" id="count-total">–</span><span class="summary-label">ツール</span></div>
-    <div class="summary-item"><span class="summary-num" id="count-categories">–</span><span class="summary-label">カテゴリ</span></div>
+    <div class="summary-item"><span class="summary-num" id="count-total">–</span><span class="summary-label" id="summary-label-tools">ツール</span></div>
+    <div class="summary-item"><span class="summary-num" id="count-categories">–</span><span class="summary-label" id="summary-label-categories">カテゴリ</span></div>
   </section>
 
   <section class="controls" aria-label="検索と絞り込み">
@@ -49,11 +50,11 @@
   <nav class="toc" id="toc" aria-label="目次">
     <div class="toc-head">
       <span class="toc-compass" id="toc-compass" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M12 5 L14.5 12 L12 19 L9.5 12 Z" fill="currentColor"/><circle cx="12" cy="12" r="1.6" fill="currentColor"/></svg></span>
-      <span class="toc-title">探検マップ</span>
+      <span class="toc-title" id="toc-title">探検マップ</span>
       <span class="toc-sub" id="toc-sub"></span>
       <button type="button" class="toc-dice" id="toc-dice">
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4" fill="currentColor" opacity="0.3"/><circle cx="8.5" cy="8.5" r="1.8" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.8" fill="currentColor"/><circle cx="12" cy="12" r="1.8" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.8" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.8" fill="currentColor"/></svg>
-        おまかせジャンプ
+        <span id="toc-dice-label">おまかせジャンプ</span>
       </button>
     </div>
     <div class="toc-scenery" aria-hidden="true">
@@ -102,7 +103,7 @@
 </main>
 
 <footer>
-  <p>データ： Supabase（tech_stack_tools）</p>
+  <p id="footer-text">データ： Supabase（tech_stack_tools）</p>
 </footer>
 
 <script src="app.js"></script>
